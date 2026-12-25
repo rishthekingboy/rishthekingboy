@@ -1,25 +1,41 @@
 # Hey there! 👋
 
-I'm Rishabh Singh, a full-stack software developer with over 2 years of experience. I specialize in MERN stack development and have worked extensively with technologies including React.js, Next.js, Node.js, Express.js, MongoDB, Azure, Cosmos DB, Firebase, React Native, HTML, CSS, JavaScript, Kotlin, and Jetpack Compose.
+I'm **Rishabh Singh**, a Full-Stack Software Developer with **4.5+ years of experience** building scalable web applications and cloud-native backend systems. I specialize in the **JavaScript & TypeScript** ecosystem—working across **React, Next.js, Node.js, NestJS, and Express**—backed by **PostgreSQL, MongoDB, Redis, and Microsoft Azure**.
 
 ## About Me ℹ️
 
-I am passionate about crafting efficient and user-friendly web and mobile applications. My experience spans across various domains, including web development, mobile app development, and cloud services.
+I enjoy designing clean, reliable full-stack architectures—from enterprise Insurance/FinTech workflows powered by Azure Durable Functions to real-time collaborative web apps.
 
-- 🌱 Currently exploring new technologies and frameworks.
-- 💼 Open to new opportunities.
+- 🏗️ **Building:** Real-time collaboration tools, role-based access control utilities, and high-throughput backend services.
+- 🌱 **Currently Exploring:** Python (3.14), distributed systems patterns (Docker, clustering, WebSockets, BullMQ), and Agentic AI.
+- 💼 **Status:** Open to Full-Stack Developer opportunities.
+
+## Tech Stack 🛠️
+
+- **Frontend:** TypeScript, JavaScript, React.js, Next.js, Tailwind CSS, HTML5, CSS3
+- **Backend:** Node.js, NestJS, Express.js, Laravel, REST APIs, WebSockets
+- **Databases & Caching:** PostgreSQL, MongoDB, Azure Cosmos DB, Redis
+- **Cloud & DevOps:** Microsoft Azure (Function Apps, Durable Functions), Docker, GitLab CI/CD
+- **Mobile & Other:** React Native, Firebase, Kotlin, Jetpack Compose
+
+## Featured Projects 💻
+
+- **Collab Board Relay** — Real-time collaborative whiteboard application built with React, Node.js, and Yjs.
+- **PrintForge Studio** — Full-stack web application project.
+- **zen-rbac** — Role-based access control utility/library.
+- **NestJS LMS API** — Modular Learning Management System backend built with NestJS.
+
+*(Tip: Replace the project names above with direct links to their live demos or repositories.)*
 
 ## Let's Connect 🚀
-
-You can find me on various platforms:
 
 - [GitHub](https://github.com/rishthekingboy)
 - [LinkedIn](https://linkedin.com/in/rishthekingboy)
 - [Twitter](https://twitter.com/rishthekingboy)
 - [Medium](https://medium.com/@rishthekingboy)
-- Email: rishmark98@gmail.com
+- **Email:** rishmark98@gmail.com
 
-Feel free to reach out for collaboration or just to say hi!
+Feel free to reach out for collaboration, engineering discussions, or just to say hi!
 
 ## Stats 📊
 
@@ -28,4 +44,4 @@ Feel free to reach out for collaboration or just to say hi!
 
 ## Profile Visit Count 📈
 
-![Visitor Count](https://profile-counter.glitch.me/rishthekingboy/count.svg)
+![Visitor Count](https://komarev.com/ghpvc/?username=rishthekingboy&color=blue)
